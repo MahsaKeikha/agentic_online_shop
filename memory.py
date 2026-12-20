@@ -2,7 +2,12 @@ from __future__ import annotations
 from pathlib import Path
 from typing import List
 from config import (
-    ORDERS_DIR, CATALOG_DIR, CUSTOMERS_DIR, NOTES_DIR, DRAFTS_DIR, EXPORTS_DIR, POLICY_PATH,
+    ORDERS_DIR,
+    CATALOG_DIR,
+    NOTES_DIR,
+    DRAFTS_DIR,
+    EXPORTS_DIR,
+    POLICY_PATH,
 )
 
 
